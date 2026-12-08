@@ -1,0 +1,67 @@
+-- Migrated from tmux (~/.tmux.conf), Herdr (~/.config/herdr/config.toml) and kitty (~/.config/kitty/kitty.conf).
+
+-- Prefix ctrl+s: pressing it twice sends ctrl+s to the program.
+rex.bind("ctrl+s>ctrl+s", "pane.send_key", { key = "ctrl+s" })
+
+-- Pane focus (tmux and Herdr)
+rex.bind("ctrl+s>h", "pane.focus", { direction = "left" })
+rex.bind("ctrl+s>j", "pane.focus", { direction = "down" })
+rex.bind("ctrl+s>k", "pane.focus", { direction = "up" })
+rex.bind("ctrl+s>l", "pane.focus", { direction = "right" })
+
+-- tmux
+rex.bind("ctrl+s>shift+'", "pane.split", { direction = "down" })
+rex.bind("ctrl+s>shift+5", "pane.split", { direction = "right" })
+
+-- Herdr
+rex.bind("ctrl+s>x", "pane.close")
+rex.bind("ctrl+s>shift+x", "client.tab.close")
+rex.bind("ctrl+s>shift+d", "session.close")
+rex.bind("ctrl+s>tab", "pane.focus_next")
+rex.bind("ctrl+s>shift+tab", "pane.focus_previous")
+rex.bind("ctrl+s>g", "session.switch")
+rex.bind("ctrl+s>c", "client.tab.new")
+rex.bind("ctrl+s>shift+n", "session.new")
+rex.bind("ctrl+s>n", "client.tab.next")
+rex.bind("ctrl+s>p", "client.tab.previous")
+rex.bind("ctrl+s>shift+r", "client.config.reload")
+rex.bind("ctrl+s>shift+p", "pane.rename")
+rex.bind("ctrl+s>shift+t", "client.tab.rename")
+rex.bind("ctrl+s>shift+w", "session.rename")
+rex.bind("ctrl+s>s", "client.settings")
+rex.bind("ctrl+s>-", "pane.split", { direction = "down" })
+rex.bind("ctrl+s>v", "pane.split", { direction = "right" })
+rex.bind("ctrl+s>1", "client.tab.goto", { index = 1 })
+rex.bind("ctrl+s>2", "client.tab.goto", { index = 2 })
+rex.bind("ctrl+s>3", "client.tab.goto", { index = 3 })
+rex.bind("ctrl+s>4", "client.tab.goto", { index = 4 })
+rex.bind("ctrl+s>5", "client.tab.goto", { index = 5 })
+rex.bind("ctrl+s>6", "client.tab.goto", { index = 6 })
+rex.bind("ctrl+s>7", "client.tab.goto", { index = 7 })
+rex.bind("ctrl+s>8", "client.tab.goto", { index = 8 })
+rex.bind("ctrl+s>9", "client.tab.goto", { index = 9 })
+rex.bind("ctrl+s>b", "client.sidebar.toggle")
+rex.bind("ctrl+s>w", "session.switch")
+rex.bind("ctrl+s>z", "pane.zoom")
+
+-- Herdr resize mode
+rex.mode("resize", { exclusive = true })
+rex.bind("resize/enter", "client.mode.exit")
+rex.bind("resize/escape", "client.mode.exit")
+rex.bind("ctrl+s>r", "client.mode.enter", { name = "resize" })
+rex.bind("resize/left", "pane.resize", { direction = "left" })
+rex.bind("resize/down", "pane.resize", { direction = "down" })
+rex.bind("resize/up", "pane.resize", { direction = "up" })
+rex.bind("resize/right", "pane.resize", { direction = "right" })
+
+-- kitty
+rex.bind("alt+0", "client.tab.goto", { index = 10 })
+rex.bind("alt+1", "client.tab.goto", { index = 1 })
+rex.bind("alt+2", "client.tab.goto", { index = 2 })
+rex.bind("alt+3", "client.tab.goto", { index = 3 })
+rex.bind("alt+4", "client.tab.goto", { index = 4 })
+rex.bind("alt+5", "client.tab.goto", { index = 5 })
+rex.bind("alt+6", "client.tab.goto", { index = 6 })
+rex.bind("alt+7", "client.tab.goto", { index = 7 })
+rex.bind("alt+8", "client.tab.goto", { index = 8 })
+rex.bind("alt+9", "client.tab.goto", { index = 9 })
