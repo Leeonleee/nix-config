@@ -6,6 +6,7 @@
     ../programs/herdr.nix
     ../programs/pi.nix
     ../programs/claude-code.nix
+    ../programs/rex.nix
   ];
 
   # Convenient baseline toolchains for scripts and small projects. Keep
